@@ -1,0 +1,13 @@
+project_id = "adler-goals"
+
+[functions.dispatch]
+verify_jwt = false
+
+[functions.slack-interactions]
+verify_jwt = false
+
+[functions.calendar-oauth]
+verify_jwt = false
+
+[functions.calendar-sync]
+verify_jwt = false
